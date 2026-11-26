@@ -1,0 +1,5 @@
+{
+  "schema": 2,
+  "require_sha256": true,
+  "channels": ["patches", "cheats"]
+}
